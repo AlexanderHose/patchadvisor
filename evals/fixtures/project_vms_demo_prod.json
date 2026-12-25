@@ -1,0 +1,71 @@
+{
+  "project_id": "demo-prod",
+  "instances": [
+    {
+      "name": "legacy-app-1",
+      "zone": "us-east1-b",
+      "status": "TERMINATED",
+      "machine_type": "e2-micro",
+      "labels": {
+        "priority": "critical",
+        "owner": "secops",
+        "service_account": "not-set"
+      },
+      "tags": [
+        "http",
+        "ssh"
+      ]
+    },
+    {
+      "name": "canary-app-1",
+      "zone": "us-central1-c",
+      "status": "RUNNING",
+      "machine_type": "e2-micro",
+      "labels": {
+        "env": "canary",
+        "goog-ops-agent-policy": "v2-template-1-7-0"
+      },
+      "tags": []
+    },
+    {
+      "name": "canary-web-1",
+      "zone": "us-central1-c",
+      "status": "RUNNING",
+      "machine_type": "e2-small",
+      "labels": {
+        "env": "canary",
+        "goog-ops-agent-policy": "v2-x86-template-1-4-0"
+      },
+      "tags": [
+        "ssh"
+      ]
+    },
+    {
+      "name": "prod-web-1",
+      "zone": "us-central1-c",
+      "status": "TERMINATED",
+      "machine_type": "e2-small",
+      "labels": {
+        "env": "prod"
+      },
+      "tags": [
+        "ssh"
+      ]
+    },
+    {
+      "name": "cms-web-1",
+      "zone": "us-central1-a",
+      "status": "TERMINATED",
+      "machine_type": "e2-small",
+      "labels": {
+        "priority": "critical",
+        "owner": "secops",
+        "service_account": "na"
+      },
+      "tags": [
+        "http",
+        "ssh"
+      ]
+    }
+  ]
+}

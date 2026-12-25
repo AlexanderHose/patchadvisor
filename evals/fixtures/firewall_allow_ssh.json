@@ -1,0 +1,34 @@
+{
+  "id": "1000000000000000001",
+  "kind": "compute#firewall",
+  "name": "allow-ssh",
+  "creationTimestamp": "2025-01-15T10:00:00.000-08:00",
+  "targetTags": [
+    "ssh"
+  ],
+  "direction": "INGRESS",
+  "allowed": [
+    {
+      "ports": [
+        "22"
+      ],
+      "IPProtocol": "tcp"
+    }
+  ],
+  "sourceRanges": [
+    "0.0.0.0/0"
+  ],
+  "network": "https://www.googleapis.com/compute/v1/projects/demo-prod/global/networks/demo-vpc",
+  "disabled": false,
+  "logConfig": {
+    "enable": false
+  },
+  "description": "",
+  "priority": 1000,
+  "selfLink": "https://www.googleapis.com/compute/v1/projects/demo-prod/global/firewalls/allow-ssh",
+  "denied": [],
+  "destinationRanges": [],
+  "sourceServiceAccounts": [],
+  "sourceTags": [],
+  "targetServiceAccounts": []
+}
